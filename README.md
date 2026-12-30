@@ -53,14 +53,18 @@ Bachelor of Information and Communication Technology (Honours)
 **Programming exposure:** Java, Python and C
 
 
+
 ## Selected Academic Projects
 
-| Project | Focus |
+| Project | Description |
 | --- | --- |
-| [Eventify](https://github.com/GaweshaKavindi/eventify-case-study) | Event Management & Ticketing |
-| [SkillBridge Lanka](https://github.com/GaweshaKavindi/skillbridge-job-portal) | Job & Internship Management |
-| [PulseEd](https://github.com/GaweshaKavindi/pulseed) | Education & Design Thinking |
-| [StudyLink](https://github.com/GaweshaKavindi/studylink) | Business Planning & Peer Learning
+| [SkillBridge Lanka](https://github.com/GaweshaKavindi/skillbridge-job-portal) | Job and Internship Management |
+| [Eventify](https://github.com/GaweshaKavindi/eventify-case-study) | Event Management and Ticketing |
+| [PulseEd](https://github.com/GaweshaKavindi/pulseed) | Education Delivery and Evaluation |
+| [StudyLink](https://github.com/GaweshaKavindi/studylink) | Peer Tutoring and Study Group Platform |
+
+My academic project contributions include report preparation and project documentation.
+
 
 ## Extracurricular Activities
 

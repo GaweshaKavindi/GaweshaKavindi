@@ -57,21 +57,22 @@ Bachelor of Information and Communication Technology (Honours)
 ## Selected Academic Projects
 
 | Project | Description |
-| --- | --- |
+|---|---|
 | [SkillBridge Lanka](https://github.com/GaweshaKavindi/skillbridge-job-portal) | Job and Internship Management |
 | [Eventify](https://github.com/GaweshaKavindi/eventify-case-study) | Event Management and Ticketing |
 | [PulseEd](https://github.com/GaweshaKavindi/pulseed) | Education Delivery and Evaluation |
 | [StudyLink](https://github.com/GaweshaKavindi/studylink) | Peer Tutoring and Study Group Platform |
-| [Skin Cancer Detection](https://github.com/GaweshaKavindi/skin-cancer-detection) | Machine Learning and Data Preprocessing |
 
 My academic project contributions include report preparation and project documentation.
 
 ## Additional Academic Projects
 
 | Project | Description |
-| --- | --- |
-| [Auto Alchemist](https://github.com/IT24103959/car-maintenance-service-java) | Car Maintenance and Service Management System |
-| [Skin Cancer Detection](https://github.com/IT24103624/SkinCancer_Detection_System) | Machine Learning and Image Data Preprocessing |
+|---|---|
+| [Auto Alchemist](https://github.com/IT24103959/car-maintenance-service-java) | Car Maintenance and Service Management |
+| [Skin Cancer Detection](https://github.com/GaweshaKavindi/skin-cancer-detection) | Machine Learning and Image Data Preprocessing |
+
+These are academic group projects.
 
 These are academic group projects.
 

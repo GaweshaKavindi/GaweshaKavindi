@@ -62,6 +62,7 @@ Bachelor of Information and Communication Technology (Honours)
 | [Eventify](https://github.com/GaweshaKavindi/eventify-case-study) | Event Management and Ticketing |
 | [PulseEd](https://github.com/GaweshaKavindi/pulseed) | Education Delivery and Evaluation |
 | [StudyLink](https://github.com/GaweshaKavindi/studylink) | Peer Tutoring and Study Group Platform |
+| [Skin Cancer Detection](https://github.com/GaweshaKavindi/skin-cancer-detection) | Machine Learning and Data Preprocessing |
 
 My academic project contributions include report preparation and project documentation.
 

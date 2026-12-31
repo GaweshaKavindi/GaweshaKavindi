@@ -65,6 +65,16 @@ Bachelor of Information and Communication Technology (Honours)
 
 My academic project contributions include report preparation and project documentation.
 
+## Additional Academic Projects
+
+| Project | Description |
+| --- | --- |
+| [Auto Alchemist](https://github.com/IT24103959/car-maintenance-service-java) | Car Maintenance and Service Management System |
+| [Skin Cancer Detection](https://github.com/IT24103624/SkinCancer_Detection_System) | Machine Learning and Image Data Preprocessing |
+
+These are academic group projects.
+
+
 
 ## Extracurricular Activities
 
